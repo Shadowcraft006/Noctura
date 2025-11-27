@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d6490874829ea1c40a260ddf19f2d96a, type: 3}
+  m_Name: DarkMagic
+  m_EditorClassIdentifier: 
+  className: Dark Magic
+  skills:
+  - {fileID: 11400000, guid: 1f7b2214dd6bb244bb7a7af0fe43d54b, type: 2}
+  - {fileID: 11400000, guid: 1f7b2214dd6bb244bb7a7af0fe43d54b, type: 2}
+  - {fileID: 11400000, guid: 54ffcee77e2dd3642b6325fc8f84296b, type: 2}
+  - {fileID: 11400000, guid: 98de872e50aa0f74d8999e15cd6d9a91, type: 2}
+  - {fileID: 11400000, guid: e9028bbf35216474786184b5bb58c884, type: 2}
+  - {fileID: 11400000, guid: 2555e3df335ee264f847e56386e3677b, type: 2}
+  - {fileID: 11400000, guid: 33b5ade8fee73704bb199f659a9aed52, type: 2}
+  - {fileID: 11400000, guid: b5837808107b6a9429ccf8bad42c28d9, type: 2}
+  - {fileID: 11400000, guid: 18960798472efa747aae317d179cf2fa, type: 2}
+  - {fileID: 11400000, guid: 0a0b64dec3df8414a8891dea4f480050, type: 2}
+  - {fileID: 11400000, guid: 4aa13a0648dfbf74b98122f0f92f69e1, type: 2}
+  - {fileID: 11400000, guid: 5a89354cca6fb1b41ad52abeabb1a8da, type: 2}
+  - {fileID: 11400000, guid: afc999f6f8ff7be44a37a9881b8513d4, type: 2}
+  - {fileID: 11400000, guid: e5b7ae82b91d0d74f88ff3a0f6eb4a99, type: 2}
+  - {fileID: 11400000, guid: 28f8967f1b9be4c4fa93ae658f7e78f3, type: 2}
+  - {fileID: 11400000, guid: 9dd5de298ff16c148b09589df58e1ed6, type: 2}
+  - {fileID: 11400000, guid: 5038b76a69b626d4b8f47c5a98bc0665, type: 2}
+  - {fileID: 11400000, guid: eb9743fa3ba6f374b979380c72adf437, type: 2}
+  - {fileID: 11400000, guid: eda99381fca2ae04995f66b10881a116, type: 2}
+  icon: {fileID: 21300000, guid: 9afc35d91eb4f2d489a76592cc543623, type: 3}

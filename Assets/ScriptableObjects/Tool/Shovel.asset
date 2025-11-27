@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 713b2003f2656ac41bbb19f4f245fe8d, type: 3}
+  m_Name: Shovel
+  m_EditorClassIdentifier: Assembly-CSharp::ToolSO
+  itemID: tool_shovel
+  itemName: Shovel
+  description: Shovel to test tools
+  rarity: 2
+  itemType: 8
+  dropPool: 8
+  icon: {fileID: 21300000, guid: 959a812674e1d7742960a89a262af809, type: 3}
+  maxStackSize: 1
+  toolPrefab: {fileID: 919132149155446097, guid: 1a37b54945afdb843b0fe24dd4dc951d, type: 3}
+  durability: 100
+  efficiency: 2
